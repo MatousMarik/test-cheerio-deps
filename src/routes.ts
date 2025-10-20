@@ -1,3 +1,5 @@
+
+// TODO: try removing the "Element" from the imports
 import type { Cheerio, Element } from 'cheerio' with { 'resolution-mode': 'require' };
 import { createPlaywrightRouter } from 'crawlee';
 
